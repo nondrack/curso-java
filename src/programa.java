@@ -1,3 +1,7 @@
+import java.util.Scanner;
+
 void main  (){
-    IO.println("OLa");
+    Scanner scanner = new Scanner(System.in);
+    String nome = scanner.nextLine();
+    IO.println(nome);
 }
