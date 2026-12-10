@@ -1,4 +1,4 @@
-package retangulo;
+package programa;
 
 import entidade.Retangulo;
 

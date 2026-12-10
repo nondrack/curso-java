@@ -12,6 +12,7 @@ public class ex8 {
         Double salario = scanner.nextDouble();
         Double imposto;
 
+        
 
         if(salario > 4500.00){
             imposto = (salario - 4500)*0.28 + 1500 * 0.18 + 1000 * 0.08;
