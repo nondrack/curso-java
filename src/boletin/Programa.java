@@ -22,7 +22,7 @@ public class Programa {
         }else {
             System.out.printf("%s, reprovado faltaou nota = %.2f, nota final = %.2f",boletin.nome,boletin.faltaNota(),boletin.notaTotal());
         }
-
+        sc.close();
     }
 
 }
