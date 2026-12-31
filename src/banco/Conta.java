@@ -3,16 +3,12 @@ package banco;
 public class Conta {
     private Integer numeroConta;
     private String nome;
-    private Double valor;
+    private double valor;
 
-    public Conta (Integer numeroConta, String nome, Double depositoInicial){
+    public Conta (Integer numeroConta, String nome, Double valor ){
         this.numeroConta = numeroConta;
         this.nome = nome;
-        deposito(depositoInicial);
-    }
-    public Conta (Integer numeroConta, String nome){
-        this.numeroConta = numeroConta;
-        this.nome =  nome;
+        depositoInicial(valor);
     }
     public Integer getNumeroConta (){
         return numeroConta;
@@ -29,7 +25,7 @@ public class Conta {
         return valor;
     }
 
-    public void deposito(Double amount){
+    public void depositoInicial(Double amount){
         valor += amount;
     }
     public void saque(Double amount){
@@ -42,7 +38,7 @@ public class Conta {
                 +", Nome: "
                 + nome
                 + ", Valor na conta $"
-                + valor;
+                + String.format("%.2f", valor);
     };
 
 

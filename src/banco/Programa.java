@@ -14,8 +14,8 @@ public class Programa {
         System.out.print("Digite seu nome : ");
         String nome = sc.next();
         System.out.print("Digite um valor inicial desejado: ");
-        Double valorInicial = sc.nextDouble();
-        Conta conta = new Conta (numeroConta, nome, valorInicial);
+        Double valor = sc.nextDouble();
+        Conta conta = new Conta(numeroConta, nome, valor);
 
         System.out.println();
         System.out.println(conta);
